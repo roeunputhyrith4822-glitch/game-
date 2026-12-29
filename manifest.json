@@ -1,0 +1,11 @@
+
+{
+  "name": "Brain Puzzle Offline",
+  "short_name": "Brain Puzzle",
+  "description": "15 Offline Brain Puzzle Games",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101326",
+  "theme_color": "#101326",
+  "orientation": "portrait"
+}
